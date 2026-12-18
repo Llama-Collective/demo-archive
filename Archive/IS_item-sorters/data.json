@@ -4,6 +4,12 @@
   "code": "IS",
   "category": "Example Archive",
   "description": "Sorts items using hoppers",
-  "currentCodeId": 19,
-  "entries": []
+  "currentCodeId": 20,
+  "entries": [
+    {
+      "id": "1583562544126234765",
+      "code": "IS020",
+      "path": "IS020_Scenario_2026-12-18_1912"
+    }
+  ]
 }

@@ -1,0 +1,207 @@
+{
+  "format": "crea-index/1",
+  "exported": 1797607320225,
+  "session": "base:100000000000000001@1797607274850;100000000000000001:1;100000000000000002:1;folds:1",
+  "archive": {
+    "id": "1468691604553597062",
+    "name": "Llama Collective"
+  },
+  "submission": {
+    "id": "1583504044645683351",
+    "name": "Scenario 2026-12-18 15:19",
+    "status": "accepted"
+  },
+  "timelines": [
+    {
+      "branch": 0,
+      "owner": null,
+      "ownerName": null,
+      "name": null,
+      "parent": null,
+      "forkTick": null,
+      "preview": null,
+      "published": true,
+      "folded": false,
+      "why": null
+    },
+    {
+      "branch": 1,
+      "owner": "100000000000000001",
+      "ownerName": "Scenario Tester A",
+      "name": null,
+      "parent": 0,
+      "forkTick": 6,
+      "preview": null,
+      "published": true,
+      "folded": false,
+      "why": null
+    },
+    {
+      "branch": 1025,
+      "owner": "100000000000000002",
+      "ownerName": "Scenario Tester B",
+      "name": null,
+      "parent": 0,
+      "forkTick": 6,
+      "preview": null,
+      "published": false,
+      "folded": true,
+      "why": "folded"
+    }
+  ],
+  "folded": [
+    {
+      "branch": 1025,
+      "by": {
+        "user": "100000000000000002",
+        "name": "Scenario Tester B",
+        "role": "endorser"
+      },
+      "at": 1797607275787,
+      "reason": "",
+      "published": false
+    }
+  ],
+  "pruned": [
+    {
+      "by": {
+        "user": "1583347529880440864",
+        "name": "Scenario Editor",
+        "role": "admin"
+      },
+      "at": 1797607320226,
+      "leftOut": [
+        {
+          "branch": 1025,
+          "reason": "Folded by Scenario Tester B"
+        }
+      ]
+    }
+  ],
+  "needed": [],
+  "revisions": [
+    "1583504057186656277"
+  ],
+  "people": [
+    {
+      "user": "100000000000000001",
+      "name": "Scenario Tester A",
+      "role": "author",
+      "first": 1797607274175,
+      "last": 1797607275250,
+      "credits": 0
+    },
+    {
+      "user": "100000000000000002",
+      "name": "Scenario Tester B",
+      "role": "endorser",
+      "first": 1797607275315,
+      "last": 1797607275787,
+      "credits": 0
+    },
+    {
+      "user": "1583347529880440864",
+      "name": "Scenario Editor",
+      "role": "admin",
+      "first": 1797607320226,
+      "last": 1797607320226,
+      "credits": 0
+    }
+  ],
+  "events": [
+    {
+      "at": 1797607274175,
+      "user": "100000000000000001",
+      "name": "Scenario Tester A",
+      "role": "author",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "opened"
+    },
+    {
+      "at": 1797607274851,
+      "user": "100000000000000001",
+      "name": "Scenario Tester A",
+      "role": "author",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "sessionBase"
+    },
+    {
+      "at": 1797607275129,
+      "user": "100000000000000001",
+      "name": "Scenario Tester A",
+      "role": "author",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "joined"
+    },
+    {
+      "at": 1797607275250,
+      "user": "100000000000000001",
+      "name": "Scenario Tester A",
+      "role": "author",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "timeline",
+      "branch": 1
+    },
+    {
+      "at": 1797607275315,
+      "user": "100000000000000002",
+      "name": "Scenario Tester B",
+      "role": "endorser",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "opened"
+    },
+    {
+      "at": 1797607275654,
+      "user": "100000000000000002",
+      "name": "Scenario Tester B",
+      "role": "endorser",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "joined"
+    },
+    {
+      "at": 1797607275733,
+      "user": "100000000000000002",
+      "name": "Scenario Tester B",
+      "role": "endorser",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "timeline",
+      "branch": 1025
+    },
+    {
+      "at": 1797607275787,
+      "user": "100000000000000002",
+      "name": "Scenario Tester B",
+      "role": "endorser",
+      "revision": "1583504057186656277",
+      "build": "0.0.2",
+      "kind": "folded",
+      "branch": 1025,
+      "reason": ""
+    },
+    {
+      "at": 1797607320226,
+      "user": "1583347529880440864",
+      "name": "Scenario Editor",
+      "role": "admin",
+      "revision": null,
+      "build": "0.0.2",
+      "kind": "pruned",
+      "leftOut": [
+        {
+          "branch": 1025,
+          "reason": "Folded by Scenario Tester B"
+        }
+      ]
+    }
+  ],
+  "conversations": [],
+  "spending": [],
+  "lastActivity": 1797607320226
+}

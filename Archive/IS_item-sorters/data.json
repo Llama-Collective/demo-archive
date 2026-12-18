@@ -5,11 +5,5 @@
   "category": "Example Archive",
   "description": "Sorts items using hoppers",
   "currentCodeId": 21,
-  "entries": [
-    {
-      "id": "1583562638091354264",
-      "code": "IS021",
-      "path": "IS021_Scenario_2026-12-18_1912"
-    }
-  ]
+  "entries": []
 }

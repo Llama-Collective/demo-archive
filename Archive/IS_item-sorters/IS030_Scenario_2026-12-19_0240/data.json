@@ -1,0 +1,113 @@
+{
+  "id": "1583675456543006791",
+  "name": "Scenario 2026-12-19 02:40",
+  "code": "IS030",
+  "reservedCodes": [
+    "IS030"
+  ],
+  "pastPostThreadIds": [
+    "1583675647094427753"
+  ],
+  "authors": [
+    {
+      "type": "unknown",
+      "username": "Scenario Tester"
+    }
+  ],
+  "endorsers": [
+    {
+      "type": "discord-in-guild",
+      "id": "1583347529880440864",
+      "username": "LlamaBotTesting",
+      "displayName": "LlamaBotTesting",
+      "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+    }
+  ],
+  "tags": [],
+  "images": [
+    {
+      "id": "1583675457021415474",
+      "name": "preview.png",
+      "contentType": "image/png",
+      "url": "https://cdn.discordapp.com/attachments/1583675456543006791/1583675457021415474/preview.png?ex=6b274034&is=6b25eeb4&hm=745b47b87f34c91a139841e1787aea56ac88bad5ad06ec36c57f08f486cc9b19&",
+      "timestamp": 1797648052107,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1583347529880440864",
+        "username": "LlamaBotTesting",
+        "displayName": "LlamaBotTesting",
+        "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 424,
+      "canDownload": true,
+      "width": 192,
+      "height": 192,
+      "path": "images/preview.png",
+      "hash": "3b3f28d8a9945fb51c6c789dc2bbe761cde06c4c308b4856f13f758993dfa4aa",
+      "alt": "An icon for the automated staging example."
+    }
+  ],
+  "attachments": [
+    {
+      "id": "1583675457193115791",
+      "name": "IS030_sorter.litematic",
+      "contentType": "unknown",
+      "url": "https://cdn.discordapp.com/attachments/1583675456543006791/1583675457193115791/sorter.litematic?ex=6b274034&is=6b25eeb4&hm=1fdbc788422fd6c50bb1125f71fc9ba28748a5b51b5f06d42319134a90e78704&",
+      "timestamp": 1797648052107,
+      "author": {
+        "type": "discord-in-guild",
+        "id": "1583347529880440864",
+        "username": "LlamaBotTesting",
+        "displayName": "LlamaBotTesting",
+        "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+      },
+      "source": "MessageAttachment",
+      "description": "",
+      "size": 1418,
+      "canDownload": true,
+      "hash": "d1c9f69663c4f198e456184633748f4bcec1fdc7e724f8d928e3162f1ce36aea",
+      "path": "attachments/IS030_sorter.litematic",
+      "litematic": {
+        "size": "4x7x10",
+        "version": "1.21.11"
+      }
+    }
+  ],
+  "records": {
+    "description": "A compact 2-wide item sorter. It filters one item type per slice into a chest; throughput is about 3.3 items per second.",
+    "features": [
+      "Filters one item type per slice into a chest.",
+      "Passes everything else on.",
+      "Throughput is about 3.3 items per second, matching hopper speed."
+    ],
+    "notes": "See the [figure](https://cdn.discordapp.com/attachments/1583675456543006791/1583675457021415474/preview.png?ex=6b274034&is=6b25eeb4&hm=745b47b87f34c91a139841e1787aea56ac88bad5ad06ec36c57f08f486cc9b19&).",
+    "versions": "1.21+"
+  },
+  "styles": {},
+  "references": [],
+  "author_references": [],
+  "post": {
+    "threadId": "1583675647094427753",
+    "forumId": "1469117691766767708",
+    "continuingMessageIds": [
+      "1583675660906532955"
+    ],
+    "threadURL": "https://discord.com/channels/1468691604553597062/1583675647094427753",
+    "uploadMessageId": "1583675643785257004"
+  },
+  "archivedAt": 1797648096606,
+  "updatedAt": 1797648096606,
+  "num_comments": 0,
+  "versionRange": {
+    "min": "1.21",
+    "source": "versions"
+  },
+  "figures": [
+    {
+      "url": "https://cdn.discordapp.com/attachments/1583675456543006791/1583675457021415474/preview.png",
+      "path": "figures/1583675457021415474-preview.png"
+    }
+  ]
+}

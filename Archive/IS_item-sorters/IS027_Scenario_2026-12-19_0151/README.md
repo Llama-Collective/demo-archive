@@ -7,7 +7,7 @@
 
 **Tags:** **
 
-**Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1583663141152096379)
+**Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1583663169291689984)
 
 A compact 2-wide item sorter. It filters one item type per slice into a chest; throughput is about 3.3 items per second.
 ## Features

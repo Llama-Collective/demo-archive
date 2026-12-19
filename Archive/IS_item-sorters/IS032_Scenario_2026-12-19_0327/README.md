@@ -7,7 +7,7 @@
 
 **Tags:** **
 
-**Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1583687388293505106)
+**Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1583687422716281056)
 
 A compact 2-wide item sorter. It filters one item type per slice into a chest.
 ## Features

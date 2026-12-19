@@ -6,7 +6,8 @@
     "IS032"
   ],
   "pastPostThreadIds": [
-    "1583687388293505106"
+    "1583687388293505106",
+    "1583687422716281056"
   ],
   "authors": [
     {
@@ -121,16 +122,16 @@
   "references": [],
   "author_references": [],
   "post": {
-    "threadId": "1583687388293505106",
+    "threadId": "1583687422716281056",
     "forumId": "1469117691766767708",
     "continuingMessageIds": [
-      "1583687393859342427"
+      "1583687433420017685"
     ],
-    "threadURL": "https://discord.com/channels/1468691604553597062/1583687388293505106",
+    "threadURL": "https://discord.com/channels/1468691604553597062/1583687422716281056",
     "uploadMessageId": "1583687386884472892"
   },
   "archivedAt": 1797650896285,
-  "updatedAt": 1797650896285,
+  "updatedAt": 1797650904717,
   "num_comments": 0,
   "versionRange": {
     "min": "1.21",

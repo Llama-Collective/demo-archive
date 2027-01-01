@@ -17,3 +17,13 @@ Updated baseline example.
 
 ## Resources
 - [IS036_sorter.litematic](attachments/IS036_sorter.litematic): MC 1.21.1, Size 2x1x1 blocks
+
+## Comments
+
+### LlamaBotTesting (1/1/2027)
+See the [side view](comments_attachments/1588485400249376818-side.png).
+<img alt="reply.png" src="comments_attachments/1588485441517264896-reply.png?raw=1" height="150px">
+
+**Other attachments:**
+- [side.png](comments_attachments/1588485400249376818-side.png): discord
+

@@ -1,0 +1,64 @@
+[
+  {
+    "id": "1588485441353425011",
+    "sender": {
+      "type": "discord-in-guild",
+      "id": "1583347529880440864",
+      "username": "LlamaBotTesting",
+      "displayName": "LlamaBotTesting",
+      "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+    },
+    "content": "See the [side view](https://cdn.discordapp.com/attachments/1588485379106017370/1588485400249376818/side.png?ex=6b38bfd0&is=6b376e50&hm=bc965d3a8efc3d13fc496483790b2e81c5b115b5fc6703ba8c3f7cb632ed57a8&).",
+    "attachments": [
+      {
+        "id": "1588485400249376818",
+        "name": "side.png",
+        "contentType": "discord",
+        "url": "https://cdn.discordapp.com/attachments/1588485379106017370/1588485400249376818/side.png?ex=6b38bfd0&is=6b376e50&hm=bc965d3a8efc3d13fc496483790b2e81c5b115b5fc6703ba8c3f7cb632ed57a8&",
+        "canDownload": true,
+        "timestamp": 1798794841851,
+        "author": {
+          "type": "discord-in-guild",
+          "id": "1583347529880440864",
+          "username": "LlamaBotTesting",
+          "displayName": "LlamaBotTesting",
+          "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+        },
+        "source": "URLInMessage",
+        "description": "",
+        "hash": "e9965586fefce5ce80da75cc20bfcebd6258e1ceac14adb80211bd5d8c7f59a7",
+        "path": "comments_attachments/1588485400249376818-side.png",
+        "size": 480,
+        "image": {
+          "width": 192,
+          "height": 192
+        }
+      },
+      {
+        "id": "1588485441517264896",
+        "name": "reply.png",
+        "url": "https://cdn.discordapp.com/attachments/1588485410143739924/1588485441517264896/reply.png?ex=6b38bfd9&is=6b376e59&hm=299339c2b441e32ca7fc899dd1d1cf428392d68856c8a82ca2a51f629099645f&",
+        "size": 884,
+        "timestamp": 1798794841851,
+        "author": {
+          "type": "discord-in-guild",
+          "id": "1583347529880440864",
+          "username": "LlamaBotTesting",
+          "displayName": "LlamaBotTesting",
+          "iconURL": "https://cdn.discordapp.com/avatars/1583347529880440864/8eced0440f8271be104ba67dbf1e84b7.webp"
+        },
+        "source": "MessageAttachment",
+        "description": "",
+        "contentType": "image/png",
+        "canDownload": true,
+        "hash": "034925ce36c16f83f23fb20fa1a1f4d624a70db38a5d0f1f1af4133ecb47fccb",
+        "path": "comments_attachments/1588485441517264896-reply.png",
+        "image": {
+          "width": 192,
+          "height": 192
+        }
+      }
+    ],
+    "timestamp": 1798794842581
+  }
+]

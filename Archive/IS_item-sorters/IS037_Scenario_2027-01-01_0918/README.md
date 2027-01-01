@@ -1,5 +1,5 @@
 # Scenario 2027-01-01 09:18
-<img alt="preview.png" src="images/preview.png?raw=1">
+<img alt="side.png" src="images/side.png?raw=1">
 
 **Authors:** *Scenario Tester*
 
@@ -9,7 +9,7 @@
 
 **Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1588486710378102796)
 
-Compare the [preview](images/preview.png) and the [side view](https://cdn.discordapp.com/attachments/1588486682980655154/1588486700261441588/side.png?ex=6b38c105&is=6b376f85&hm=18bb396b05b2814e2793d07b8db8c60599c53fa981d9d0e79aaaaaa8d4e59834&).
+Compare the [preview](https://cdn.discordapp.com/attachments/1588486682980655154/1588486683446345820/preview.png?ex=6b38c101&is=6b376f81&hm=1431441c3b2fbf9ef390df3887b703111e8aff235decbf392e9ed8407a03149a&) and the [side view](images/side.png).
 ## Features
 - Throughput is about 3.3 items per second (hopper speed).
 - Works in Java 1.21+.

@@ -1,5 +1,5 @@
 # Scenario 2027-01-01 09:13
-<img alt="preview.png" src="images/preview.png?raw=1">
+<img alt="side.png" src="images/side.png?raw=1">
 
 **Authors:** *Scenario Tester*
 
@@ -9,7 +9,7 @@
 
 **Original post:** [View on Discord](https://discord.com/channels/1468691604553597062/1588485410143739924)
 
-Compare the [preview](images/preview.png) and the [side view](https://cdn.discordapp.com/attachments/1588485379106017370/1588485400249376818/side.png?ex=6b38bfd0&is=6b376e50&hm=bc965d3a8efc3d13fc496483790b2e81c5b115b5fc6703ba8c3f7cb632ed57a8&).
+Compare the [preview](https://cdn.discordapp.com/attachments/1588485379106017370/1588485379227389993/preview.png?ex=6b38bfcb&is=6b376e4b&hm=f0ce9583222abe31e12944ce075753136901d3ecb51e401c716082615d8c3da3&) and the [side view](images/side.png).
 ## Features
 - Throughput: about 3.3 items per second (hopper speed).
 ## Notes

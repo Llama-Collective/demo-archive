@@ -26,11 +26,11 @@
   "tags": [],
   "images": [
     {
-      "id": "1588485379227389993",
-      "name": "preview.png",
-      "url": "https://cdn.discordapp.com/attachments/1588485379106017370/1588485379227389993/preview.png?ex=6b38bfcb&is=6b376e4b&hm=f0ce9583222abe31e12944ce075753136901d3ecb51e401c716082615d8c3da3&",
-      "size": 695,
-      "timestamp": 1798794827010,
+      "id": "1588485400249376818",
+      "name": "side.png",
+      "url": "https://cdn.discordapp.com/attachments/1588485379106017370/1588485400249376818/side.png?ex=6b38bfd0&is=6b376e50&hm=bc965d3a8efc3d13fc496483790b2e81c5b115b5fc6703ba8c3f7cb632ed57a8&",
+      "size": 387,
+      "timestamp": 1798794832096,
       "author": {
         "type": "discord-in-guild",
         "id": "1583347529880440864",
@@ -42,10 +42,10 @@
       "description": "",
       "contentType": "image/png",
       "canDownload": true,
-      "width": 160,
-      "height": 136,
-      "path": "images/preview.png",
-      "hash": "25352f775adb7b4966c7730ba0f8d357d503471cba5dbe43aba8e1d2719a6925"
+      "width": 152,
+      "height": 143,
+      "path": "images/side.png",
+      "hash": "f0ea9730b77cce28549bb0ee92ab15b08e2dbd68ad0a02765a6f9f0d0ead907e"
     }
   ],
   "attachments": [
@@ -104,6 +104,6 @@
     "uploadMessageId": "1588485408935780424"
   },
   "archivedAt": 1798794833883,
-  "updatedAt": 1798794833883,
+  "updatedAt": 1798794845217,
   "num_comments": 1
 }
